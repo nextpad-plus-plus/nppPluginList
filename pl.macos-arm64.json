@@ -996,6 +996,20 @@
             "dylib-built": "2026-12-11",
             "minos": "11.0",
             "npp-min-version": "1.0.7"
+        },
+        {
+            "folder-name": "RunPwsh",
+            "display-name": "RunPwsh",
+            "version": "4.0.3",
+            "id": "d0c274571f27a03ea8657bc3bb29af6204e3f6ce2ea02abe1a78c1c455c52363",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/RunPwsh.macos/releases/download/v4.0.3/RunPwshv4.0.3.zip",
+            "description": "Runs the current file, selection or line in PowerShell (pwsh) inside an embedded terminal panel with one persistent interactive session, like the PowerShell ISE / VS Code: variables and functions survive between runs, and interactive prompts (Get-Credential, tab completion, history) work in the panel. Can open an interactive pwsh in Terminal.app instead, and offers a one-click Homebrew install when pwsh is missing. Requires PowerShell 7+ at runtime.\nmacOS Build: https://github.com/nextpad-plus-plus-plugins/RunPwsh.macos",
+            "author": "Maik Wendelken (ioso71)",
+            "homepage": "https://github.com/ioso71/RunPwsh.macos",
+            "dylib-id": "e3cd7acc95ee92d890357161858f872ce64155ed0108a738971135043711bee8",
+            "dylib-built": "2026-12-11",
+            "minos": "12.0",
+            "npp-min-version": "1.0.7"
         }
     ]
 }
