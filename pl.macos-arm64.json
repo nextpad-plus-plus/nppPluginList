@@ -926,6 +926,20 @@
             "dylib-built": "2026-10-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8"
+        },
+        {
+            "folder-name": "TCSyslogFinder",
+            "display-name": "TC Syslog Finder",
+            "version": "1.0.0",
+            "id": "3380ee9c1cd14a303e269472f282813307f9ba6c00672750dabf6de7df8a0e3c",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/TCSyslogFinder.macos/releases/download/v1.0.0/TCSyslogFinderv1.0.0.zip",
+            "description": "Instantly find and open the latest Siemens Teamcenter syslog in Nextpad++. One command (Cmd-Opt-Shift-L) opens the newest file matching the configured pattern (default tcserver*.syslog), turns on Monitoring (tail -f) and jumps to the end of the file.\n\nAlso: Highlight Lines Containing Prefix by Level (Cmd-Opt-Shift-P) - full-line highlights for lines containing your configured prefix, colored by detected log level (ERROR/FATAL/CRITICAL, WARNING, INFO, DEBUG/TRACE, other; five configurable colors; run again to clear); Open Syslog Folder and Open TC Logs Root Folder in Finder; Clean Old Syslogs older than a configurable threshold. Settings live in a Windows-compatible TCSyslogFinder.ini (same keys and defaults as the Windows plugin); on first run the paths are seeded from SIEMENS_LOGGING_ROOT. Feature parity with the Windows plugin v1.2.0. Universal arm64+x86_64.\n\nmacOS Port Author: Andrew Letov\nmacOS Homepage: https://github.com/nextpad-plus-plus-plugins/TCSyslogFinder.macos",
+            "author": "bsagarzazu",
+            "homepage": "https://github.com/bsagarzazu/npp-tc-syslog-finder",
+            "dylib-id": "67de92f4da768794a2788b155ce2a928083052c1e40170245e503403363b5b47",
+            "dylib-built": "2026-12-10",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
