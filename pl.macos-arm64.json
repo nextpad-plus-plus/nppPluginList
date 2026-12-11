@@ -1010,6 +1010,20 @@
             "dylib-built": "2026-12-11",
             "minos": "12.0",
             "npp-min-version": "1.0.7"
+        },
+        {
+            "folder-name": "AdminSave",
+            "display-name": "AdminSave",
+            "version": "1.0.1",
+            "id": "50f96ca3cdea6a5b6a6db319ac042ad330f63be4c99e7ec809c41527425de3bd",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/AdminSave.macos/releases/download/v1.0.1/AdminSavev1.0.1.zip",
+            "description": "Saves files the user has no write access to, such as root-owned configuration files: when a normal save is refused for lack of permission, it asks for Touch ID (when enabled for sudo) or the admin password and rewrites the file in place, keeping its owner and permissions. Asks only on protected saves, remembers nothing, makes no network connections.\nmacOS Build: https://github.com/nextpad-plus-plus-plugins/AdminSave.macos",
+            "author": "Danny Karpilov (BepT-DK)",
+            "homepage": "https://github.com/BepT-DK/AdminSave.macos",
+            "dylib-id": "58c575250ef0bf557f49a82db0e3275ff9bdce1b60a3d96b646328fa74b80f3e",
+            "dylib-built": "2026-12-11",
+            "minos": "11.0",
+            "npp-min-version": "1.0.9"
         }
     ]
 }
