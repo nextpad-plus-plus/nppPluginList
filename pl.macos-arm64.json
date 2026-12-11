@@ -954,6 +954,20 @@
             "dylib-built": "2026-12-10",
             "minos": "11.0",
             "npp-min-version": "1.0.9"
+        },
+        {
+            "folder-name": "XBrackets",
+            "display-name": "XBrackets Lite",
+            "version": "1.0.0",
+            "id": "3d4ce774645b4e968ea0e25246121d7cde2a1a42ea117ce99ce56d63b4751f68",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/XBrackets.macos/releases/download/v1.0.0/XBracketsv1.0.0.zip",
+            "description": "Smart bracket and quote autocompletion: typing an opening bracket/quote inserts the matching closer, with smart next/previous-character checks, escape awareness, and user-defined multi-character pairs (/* */, <!-- -->, \"\"\" \"\"\", Pascal begin...end) from a per-language JSON config. Typing the closer steps over the auto-inserted one, even after typing text inside the pair; typing an opener over a selection encloses it (Sublime-style, configurable). Also: active bracket-pair highlighting with configurable style/color/delay, and Go To / Select To Matching / Nearest bracket navigation that understands quotes and multi-character brackets. Single-character pairs already auto-inserted by Nextpad++ itself are left to the editor, so the plugin is purely additive out of the box. Feature parity with the Windows plugin v2.0.4.\nmacOS Port Author: Andrew Letov\nmacOS Homepage: https://github.com/nextpad-plus-plus-plugins/XBrackets.macos",
+            "author": "Vitaliy Dovgan (DV)",
+            "homepage": "https://github.com/d0vgan/npp-XBracketsLite",
+            "dylib-id": "39a8fea6b06b0c14b760d176a14b235cf9c4a2057079438197d9535777db8ad3",
+            "dylib-built": "2026-12-10",
+            "minos": "11.0",
+            "npp-min-version": "1.1.3"
         }
     ]
 }
