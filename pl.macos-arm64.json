@@ -1080,6 +1080,20 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.0.8"
+        },
+        {
+            "folder-name": "DocxReader",
+            "display-name": "DocxReader",
+            "version": "1.0.0",
+            "id": "eb0aab282d50dfdbf4a62077d12fe46caad699edf93f7f3a0bddc7331153e5b6",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/DocxReader.macos/releases/download/v1.0.0/DocxReaderv1.0.0.zip",
+            "description": "Open Word DOCX files as read-only, searchable text, and export them as plain text or Markdown. Works offline without Microsoft Word.\n\nFeatures:\n- Opens .docx files from File > Open, drag and drop, or Plugins > DocxReader > Open DOCX\n- Export as UTF-8 TXT or Markdown (headings, lists, links, tables, notes)\n- Settings for image placeholders and alt text, headings, tables, headers and footers, footnotes, metadata, comments and hidden text\n- Reload Document after the original changes\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by imaxxero.\n\nmacOS Port Author: Andrew Letov\nmacOS Homepage: https://github.com/nextpad-plus-plus-plugins/DocxReader.macos",
+            "author": "imaxxero; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/DocxReader.macos",
+            "dylib-id": "d585b46be6aab9777f7fa12165da332589e0f2de505b1c4978ea478ccb419fed",
+            "dylib-built": "2026-12-14",
+            "minos": "11.0",
+            "npp-min-version": "1.1.5"
         }
     ]
 }
