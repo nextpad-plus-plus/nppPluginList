@@ -1024,6 +1024,20 @@
             "dylib-built": "2026-12-11",
             "minos": "11.0",
             "npp-min-version": "1.0.9"
+        },
+        {
+            "folder-name": "JsonStringConverter",
+            "display-name": "JSON String Converter",
+            "version": "1.0.0",
+            "id": "7bdb5b13a5b75432ae330ff598f15561286676063e5278227ffddc10cb566833",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/JsonStringConverter.macos/releases/download/v1.0.0/JsonStringConverterv1.0.0.zip",
+            "description": "Turns an escaped JSON string such as \"{\\\"a\\\":1}\" into real, formatted JSON: unescapes (surrounding quotes optional, double- and triple-escaped strings unwrapped, \\uXXXX decoded) and pretty-prints in one step. Also unescape-only, pretty print, minify and the reverse (JSON -> escaped string). Works on the selection, or the whole document when nothing is selected; every change is one undo step.\nmacOS Build: https://github.com/nextpad-plus-plus-plugins/JsonStringConverter.macos",
+            "author": "Meysam Mahdavirad",
+            "homepage": "https://github.com/meysam-mahdavirad/JsonStringConverter",
+            "dylib-id": "ab32e4dd2ed9139c0ff6f16160b30344e6827016b2979f48b8942fa6de3da653",
+            "dylib-built": "2026-12-14",
+            "minos": "11.0",
+            "npp-min-version": "1.1.0"
         }
     ]
 }
