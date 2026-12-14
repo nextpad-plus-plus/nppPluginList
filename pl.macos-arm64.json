@@ -1066,6 +1066,20 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.1.0"
+        },
+        {
+            "folder-name": "ImgTag",
+            "display-name": "ImgTag",
+            "version": "1.0.0",
+            "id": "ecc73ea9073122c9d2763da0991e05f30fbb95f1cb87e1369f854867a477f615",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/ImgTag.macos/releases/download/v1.0.0/ImgTagv1.0.0.zip",
+            "description": "Inserts HTML <img> tags with the image's width and height, and keeps them up to date.\n\nFeatures:\n- Insert Image: pick images, get <img> tags with relative src, width and height\n- Update Image Size, Resize Image (in HTML or as a resized copy), Rename Image\n- Show Image in a floating window\n- Image Gallery: a table of thumbnails linked to the full-size images\n- Works on the tag under the cursor; reads JPEG, PNG, GIF, WebP, AVIF, HEIC, SVG; EXIF orientation and @2x names\n- Toolbar button\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by Salvatore Martinico.\n\nmacOS Port Author: Andrew Letov\nmacOS Homepage: https://github.com/nextpad-plus-plus-plugins/ImgTag.macos",
+            "author": "Salvatore Martinico; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/ImgTag.macos",
+            "dylib-id": "88ce35e9dbadf0fd1cae724502c94c412ebbbd4d55fde2f201407b5a47fe8440",
+            "dylib-built": "2026-12-14",
+            "minos": "11.0",
+            "npp-min-version": "1.0.8"
         }
     ]
 }
