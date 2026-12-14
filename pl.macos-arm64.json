@@ -1052,6 +1052,20 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.0.6"
+        },
+        {
+            "folder-name": "FormatSQL",
+            "display-name": "Datamodder SQL Formatter",
+            "version": "1.1.0",
+            "id": "42f25e4781e729fa1f0f8d5538efe58779dc1ea038c34cee7578f8f506712b9d",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/FormatSQL.macos/releases/download/v1.1.0/FormatSQLv1.1.0.zip",
+            "description": "Formats, minifies and converts SQL directly in Nextpad++.\nFeatures:\n- Format / minify SQL, format-on-save, format-and-copy\n- Multi-dialect conversion (ANSI, Snowflake, MS SQL, PostgreSQL, MySQL, SQLite, Databricks)\n- Quote, comment-style, boolean and number-format conversion\n- Paste an Excel column or row as a quoted SQL list\n- Configurable casing, alignment, structure and spacing rules with saved profiles\nmacOS Build: https://github.com/nextpad-plus-plus-plugins/FormatSQL.macos",
+            "author": "Datamodder",
+            "homepage": "https://datamodder.com/utils/sql-formatter",
+            "dylib-id": "ea02b8824f2917f5355a85fb0556fa80b87d71a51e94576e895373df4d5bb833",
+            "dylib-built": "2026-12-14",
+            "minos": "11.0",
+            "npp-min-version": "1.1.0"
         }
     ]
 }
