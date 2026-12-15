@@ -108,14 +108,14 @@
     {
       "folder-name": "DSpellCheck",
       "display-name": "DSpellCheck",
-      "version": "1.0.2",
-      "id": "c771e18b76002cfd41a20f759fc6af03b344df3a81546a6c2b80d7e83cca7192",
-      "repository": "https://github.com/nextpad-plus-plus-plugins/DSpellCheck.linux/releases/download/v1.0.2/DSpellCheckv1.0.2-linux-x86.zip",
-      "description": "Live spell-checking with a bundled, self-contained Hunspell engine and 100+ languages available for download.\n\nFeatures:\n- Red-squiggle underlining of misspelled words as you type/scroll\n- Left single-click a misspelled word for suggestions (Ignore / Add to dictionary)\n- Find next/previous misspelling; copy/erase/bookmark misspellings\n- Multiple simultaneous languages; change current language\n- In code, check only comments/strings/identifiers (per-lexer aware)\n- File-type filtering; debug log\n- In-app Download Dictionaries dialog (LibreOffice/OpenOffice .aff/.dic)\n- Settings (Simple + Advanced)\n\nDictionaries are downloaded on demand (Change Current Language > Download Languages).\n\nLinux Author: Andrew Letov\nHomepage: https://github.com/nextpad-plus-plus-plugins/DSpellCheck.macos",
+      "version": "1.0.3",
+      "id": "2f665c2cbf72c764b79192b82e690e1b1129ab87666404fa7a5fdc32702f10f1",
+      "repository": "https://github.com/nextpad-plus-plus-plugins/DSpellCheck.linux/releases/download/v1.0.3/DSpellCheckv1.0.3-linux-x86.zip",
+      "description": "Live spell-checking with a bundled, self-contained Hunspell engine and 100+ languages available for download.\n\nFeatures:\n- Red-squiggle underlining of misspelled words as you type/scroll\n- Right-click a misspelled word for suggestions (Ignore / Add to dictionary); optional left-click mode in Settings\n- Find next/previous misspelling; copy/erase/bookmark misspellings\n- Multiple simultaneous languages; change current language\n- In code, check only comments/strings/identifiers (per-lexer aware)\n- File-type filtering; debug log\n- In-app Download Dictionaries dialog (LibreOffice/OpenOffice .aff/.dic)\n- Settings (Simple + Advanced)\n\nDictionaries are downloaded on demand (Change Current Language > Download Languages).\n\nLinux Author: Andrew Letov\nHomepage: https://github.com/nextpad-plus-plus-plugins/DSpellCheck.macos",
       "author": "Sergey Semushin",
       "homepage": "https://github.com/nextpad-plus-plus-plugins/DSpellCheck.linux",
-      "so-id": "0ed9c4ea8ed62812723881dd1e361b3b92355eaed62a171e77bd25c3ada2f7b0",
-      "so-built": "2026-08-12",
+      "so-id": "9687c98b34ffd5a661cb6a26a91c6f17168ce0fb05ef82c6f883e534b76d0f27",
+      "so-built": "2026-12-14",
       "npp-min-version": "1.1.0"
     },
     {
