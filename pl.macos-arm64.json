@@ -1108,7 +1108,7 @@
             "dylib-id": "4084b56ef222f203d9554163b23a3d197a940a4cbefe35b69970b169013dcbee",
             "dylib-built": "2026-12-16",
             "minos": "11.0",
-            "npp-min-version": "1.1.4"
+            "npp-min-version": "1.1.5"
         },
         {
             "folder-name": "GitHubRepoViewer",
