@@ -1094,6 +1094,21 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.1.5"
+        },
+        {
+            "folder-name": "deckcheck",
+            "display-name": "deckcheck",
+            "version": "0.2.0",
+            "id": "042e9e3faeadd984031ab40e933296144ff64971339c2645b98b9c5c18497ca9",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/deckcheck.macos/releases/download/v0.2.0/deckcheckv0.2.0.zip",
+            "source-repository": "https://github.com/chintan-dshel/deckcheck",
+            "description": "Checks LS-DYNA keyword decks (.k, .key, .dyn, .inc) for structural mistakes, inside Nextpad++: dangling references, duplicate ids, bad values, include problems. It checks the whole model a file belongs to, across its includes.\n\nFeatures:\n- Plugins > deckcheck > Check model (Ctrl+Shift+K); saving a deck checks it again\n- Red (error) and amber (warning) squiggles on the mistaken field; hover for the message\n- Docked findings panel; double-click a row to jump to the field, opening the include if needed\n- Main decks... names the main decks per folder when the scan picks the wrong one\n- Disable stops all checking until turned back on\n\nNeeds the deckcheck engine: pip3 install deckcheck (Python 3.11 or newer). The plugin finds it on PATH and in the usual install locations, and the panel says if it is missing.\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin and engine by chintan-dshel.\n\nmacOS Port Author: Andrew Letov",
+            "author": "chintan-dshel; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/deckcheck.macos",
+            "dylib-id": "4084b56ef222f203d9554163b23a3d197a940a4cbefe35b69970b169013dcbee",
+            "dylib-built": "2026-12-16",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
