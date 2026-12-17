@@ -1113,15 +1113,15 @@
         {
             "folder-name": "GitHubRepoViewer",
             "display-name": "GitHub Repo Viewer",
-            "version": "1.0.0",
-            "id": "027e68c62757531970db8e76530394a8c04422b9f44a8f2a47c470bc1b37c256",
-            "repository": "https://github.com/nextpad-plus-plus-plugins/GitHubRepoViewer.macos/releases/download/v1.0.0/GitHubRepoViewerv1.0.0.zip",
+            "version": "1.0.1",
+            "id": "6bd6cdc50196cc688320e43c181217e8faf40e88732c878dad5268d959b112f7",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/GitHubRepoViewer.macos/releases/download/v1.0.1/GitHubRepoViewerv1.0.1.zip",
             "source-repository": "https://github.com/ufoptg/GitHubRepoViewer",
-            "description": "Browse every GitHub repository your token can access in a docked panel, open files, and push edits back on save - no clone, no git. Plus an Issues view: all open issues of the organizations you configure, grouped by repository.\n\nFeatures:\n- Repositories view: lazy tree of all repos the token can access; double-click a file to open it in Nextpad++\n- Saving pushes the edit back as a commit (confirmation dialog with an always-push option; conflicts explain recovery)\n- Issues view: open issues of configured organizations/users, grouped by repo, with GitHub-colored labels, comment counts and ages; double-click opens the issue in the browser\n- Personal Access Token stored in the macOS Keychain, never in a file\n- Filters, sort order, expanded repos and the active view persist; GitHub Enterprise supported via an apiBase setting\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by ufoptg (AGPL-3.0).\n\nmacOS Port Author: Andrew Letov",
+            "description": "Browse every GitHub repository your token can access in a docked panel, open files, and push edits back on save - no clone, no git. Plus an Issues view: all open issues of the organizations you configure, grouped by repository.\n\nFeatures:\n- Repositories view: lazy tree of all repos the token can access; double-click a file to open it in Nextpad++\n- Saving pushes the edit back as a commit (confirmation dialog with an always-push option; conflicts explain recovery)\n- Issues view: open issues of configured organizations/users, grouped by repo, with GitHub-colored labels, comment counts and ages; double-click opens the whole thread (description + comments) as Markdown in the editor; sortable in place\n- Personal Access Token stored in the macOS Keychain, never in a file\n- Filters, sort order, expanded repos and the active view persist; GitHub Enterprise supported via an apiBase setting\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by ufoptg (AGPL-3.0).\n\nmacOS Port Author: Andrew Letov",
             "author": "ufoptg; macOS port by Andrew Letov",
             "homepage": "https://github.com/nextpad-plus-plus-plugins/GitHubRepoViewer.macos",
-            "dylib-id": "2a97b6e41d5aa37cad4f01424ce4419bd77c0c186c78470e20092c53685d62da",
-            "dylib-built": "2026-12-16",
+            "dylib-id": "e3d4c44acdb4c780854ecc72e16d3e288557224be166b06d117fcc8af45f5bee",
+            "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.1.4"
         }
