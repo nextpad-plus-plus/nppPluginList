@@ -1143,14 +1143,14 @@
         {
             "folder-name": "InputSequence",
             "display-name": "Input Sequence",
-            "version": "1.5.3",
-            "id": "0b90722598027fa7c7a4882bcbe1b0aa7012a62479ccb604ab01b65aba6d83f1",
-            "repository": "https://github.com/nextpad-plus-plus-plugins/InputSequence.macos/releases/download/v1.5.3/InputSequencev1.5.3.zip",
+            "version": "1.0.0",
+            "id": "476e6782cd39876fc28f139fb8decaea633fedbfc556a9b13db31efd312da0bd",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/InputSequence.macos/releases/download/v1.0.0/InputSequencev1.0.0.zip",
             "source-repository": "https://github.com/dasu88/NPPInputSequence",
             "description": "Number every selection or caret from a one-line pattern, with a live preview in the document. Inspired by the VS Code extension vscode-input-sequence.\n\nFeatures:\n- Patterns: 0+1, 10-2, 001+5 (zero padding), 5+1:4:16 (digits and any radix 2-36), A+1 (letters), 'id-'1+1 (quoted prefix/suffix text)\n- Works on multiple selections, carets and column selections; numbers follow the order the selections were made\n- Live preview while typing; Apply keeps the result as one undo step, Cancel or Escape restores the text\n- Shortcut: Ctrl+Option+0\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by dasu88 (MIT).\n\nmacOS Port Author: Andrew Letov",
             "author": "dasu88; macOS port by Andrew Letov",
             "homepage": "https://github.com/nextpad-plus-plus-plugins/InputSequence.macos",
-            "dylib-id": "9f5a757e9884bafba52ef287028ff02154031e4d67eef791743a71c872a5a8cc",
+            "dylib-id": "7cdc8b8bc7546b76a50c7ee59a85c9ebcad565de971ad7c782075b1c70c0ba0a",
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.0.6"
