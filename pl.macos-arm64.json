@@ -1184,6 +1184,21 @@
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.0.8"
+        },
+        {
+            "folder-name": "MarkdownTableEditor",
+            "display-name": "Markdown Table Editor",
+            "version": "1.0.0",
+            "id": "bda14dbf922bf523a168f382b108673c2047a25aba94c73fdcf9db79f36216ae",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/MarkdownTableEditor.macos/releases/download/v1.0.0/MarkdownTableEditorv1.0.0.zip",
+            "source-repository": "https://github.com/krotname/NppMarkdownTableEditor",
+            "description": "Edit Markdown pipe tables as aligned text. Paste a messy table from someone else or from an AI tool, run the align command, and the columns line up with the Markdown alignment markers (---, :---, ---:, :---:) and escaped pipes preserved; UTF-8 and CJK characters count their display width.\n\nFeatures:\n- Align the table around the caret, or fit its width to the window by wrapping long cells into continuation rows (rejoined when the window grows)\n- Light Auto align after edit and Power Auto fit to window: automatic modes remembered across sessions\n- Move to the next or previous cell; insert, delete and move rows and columns; narrow or widen the current column\n- Sort rows by the current column, ascending or descending\n- Convert selected CSV/TSV text or the block around the caret into a Markdown table (quote-aware)\n- Insert a new table with a chosen number of columns and rows\n- 20 commands with Ctrl+Alt+Shift shortcuts; a Toolbar buttons chooser picks which commands get toolbar buttons\n- Follows the Nextpad++ interface language (about 20 languages bundled upstream)\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by krotname (GPL-3.0-or-later).\n\nmacOS Port Author: Andrew Letov",
+            "author": "krotname; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/MarkdownTableEditor.macos",
+            "dylib-id": "46c419268cd42a9a7ef6ba22abedee9151a500bafaddcd36b1111a3da9474783",
+            "dylib-built": "2026-12-17",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
