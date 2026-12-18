@@ -1199,6 +1199,21 @@
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.1.4"
+        },
+        {
+            "folder-name": "NppDocShare",
+            "display-name": "NppDocShare",
+            "version": "1.0.0",
+            "id": "387dc8bdf35e24493f372e56370041466b1cccdf39f1fcc6ded99f774d952c1b",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/NppDocShare.macos/releases/download/v1.0.0/NppDocSharev1.0.0.zip",
+            "source-repository": "https://github.com/chcg/NppDocShare",
+            "description": "Edit the same document in real time on two different computers — only a network connection between them is needed. Known as NppNetNote in the Windows Plugins Admin, and wire-compatible with it: a Mac and a Windows Notepad++ can share a document with each other.\n\nOne side opens the panel (Plugins > NppDocShare > Peer2Peer Document Sharing) and clicks Serve; the other enters the address and clicks Connect and receives the served document as a new tab. From then on every keystroke on either side streams to the other and is merged; your own unconfirmed edits are highlighted blue, the peer's green. A small chat sits in the panel, and the last address and port are remembered.\n\nEdits arriving while the shared document's tab is in the background are parked — the panel shows how many are waiting — and applied the moment the tab becomes active again.\n\nSecurity note: the protocol is plaintext TCP with no authentication or encryption. Use it only on a trusted LAN, a VPN, or an SSH tunnel; serving may trigger the macOS local-network/firewall prompt.\n\nTwo participants per session (upstream limit). Universal binary (Apple Silicon + Intel).\n\nOriginal plugin by Harry (GPL-2.0-or-later).\n\nmacOS Port Author: Andrew Letov",
+            "author": "Harry (harrybharry); macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/NppDocShare.macos",
+            "dylib-id": "72016d53b07752bb48dee1a22ddbe6de6bdab289e01b41ad1d1d5856bda3e6f4",
+            "dylib-built": "2026-12-18",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
