@@ -1229,6 +1229,36 @@
             "dylib-built": "2026-12-18",
             "minos": "11.0",
             "npp-min-version": "1.1.4"
+        },
+        {
+            "folder-name": "FWDataViz",
+            "display-name": "Fixed-Width Data Visualizer",
+            "version": "1.0.0",
+            "id": "d046dc357c0115f5a03edeabfea807351b743e21259265b69efa234cb97bf6c0",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/FWDataViz.macos/releases/download/v1.0.0/FWDataVizv1.0.0.zip",
+            "source-repository": "https://github.com/shriprem/FWDataViz",
+            "description": "Make fixed-width data files readable: every field of every record gets its own colour, and a docked panel shows the record type, field label, start, width and column under the cursor, plus the byte or UTF-8 code point. Files with several record types (header, detail, trailer\u2026), records spanning several lines, and multi-byte character data are supported.\n\nJump to a field, hop field by field (\u2303\u2325\u2190 / \u2303\u2325\u2192), copy a field (optionally trimmed of padding) or paste into it padded to its width, fold record blocks by user-defined fold structures, and extract selected fields into a report with reusable templates. File types can be auto-detected; file types, record types, colour themes, field types and fold structures are edited in built-in editors and stored in INI files compatible with the Windows plugin. Twelve sample files included (NOAA weather, ICD-10 codes, Treasury IPAC\u2026).\n\nOpen the panel with \u2303\u2325V or Plugins > Fixed-Width Data Visualizer. Universal binary (Apple Silicon + Intel).\n\nOriginal plugin by Shridhar Kumar (GPL-3.0).\n\nmacOS Port Author: Andrew Letov",
+            "author": "Shridhar Kumar; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/FWDataViz.macos",
+            "dylib-id": "50281a1b0af9cf470df7b045150976e9adfd5e935657afbd600f98481374a6f8",
+            "dylib-built": "2026-12-18",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
+        },
+        {
+            "folder-name": "NestedDSV",
+            "display-name": "Nested DSV Viewer",
+            "version": "1.0.0",
+            "id": "272903ee317b497e439aea32df03cee15f9e4228e7540dc5607dd1c9f903b2c4",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/NestedDSV.macos/releases/download/v1.0.0/NestedDSVv1.0.0.zip",
+            "source-repository": "https://github.com/shriprem/NestedDSV",
+            "description": "Make delimited files with several record types readable: header / detail / trailer style feeds and other nested DSV data, one record per line, identified by how the line starts. Each record type's fields get their own colours, and a docked panel shows the record type, field number and label, start, width and column under the cursor, plus the byte or UTF-8 code point. Delimiters: comma, pipe, tab, semicolon, colon, tilde, caret, Unit Separator, || and ::, or any string you set.\n\nJump to a field, hop field by field (\u2303\u2325\u2190 / \u2303\u2325\u2192), copy or replace a field, fold record blocks by user-defined fold structures, and extract selected fields into a report with reusable templates. File types can be auto-detected; file types, record types, colour themes, field types and fold structures are edited in built-in editors and stored in INI files compatible with the Windows plugin. Eight sample files included.\n\nOpen the panel with \u2303\u2325N or Plugins > Nested DSV Viewer. Universal binary (Apple Silicon + Intel).\n\nOriginal plugin by Shridhar Kumar (GPL-3.0).\n\nmacOS Port Author: Andrew Letov",
+            "author": "Shridhar Kumar; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/NestedDSV.macos",
+            "dylib-id": "ff5962dd06a989b97ac16a11ef866dfad7df4cd30d3735f03865a03461255484",
+            "dylib-built": "2026-12-18",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
