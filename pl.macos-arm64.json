@@ -1214,6 +1214,21 @@
             "dylib-built": "2026-12-18",
             "minos": "11.0",
             "npp-min-version": "1.1.4"
+        },
+        {
+            "folder-name": "YangTreeView",
+            "display-name": "YANG Tree View",
+            "version": "1.0.0",
+            "id": "b5e9d29c883f50b355f43ae132da47019f526aaedb1112148f8581976b5d95e2",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/YangTreeView.macos/releases/download/v1.0.0/YangTreeViewv1.0.0.zip",
+            "source-repository": "https://github.com/rogersacchelli/YangTreeView",
+            "description": "Interactive, collapsible tree view of YANG modules (RFC 6020/7950) in a docked panel or your browser: containers, lists, choices, groupings inlined across imports and submodules, search, schema paths, types/keys/config badges, jump to source. NETCONF request builder (get, get-config, edit-config, rpc, action) for the selected node, with fields, namespaces and validation taken from the model. Also installs YANG syntax highlighting with { } folding, in light or dark colours to match Nextpad++.\n\nPress ⌃⌥Y (or Plugins > YANG Tree View > Show YANG tree) on a .yang tab — unsaved edits included. While the panel is open it refreshes on save and follows the active .yang tab; expanded nodes, selection and scroll position are kept per module. Imported modules are found next to the current file, in the folders listed under Search paths and settings..., and in YANG_MODPATH.\n\nSame engine and viewer page as the Windows \"YANG Tree View\" plugin (the panel is identical); the macOS panel uses the system WebKit, so there is nothing else to install. Universal binary (Apple Silicon + Intel).\n\nOriginal plugin by Roger Sacchelli (GPL-3.0).\n\nmacOS Port Author: Andrew Letov",
+            "author": "Roger Sacchelli; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/YangTreeView.macos",
+            "dylib-id": "6c86edb6a23699e7c9c0d542b5e14783d73034d543abc58f6c684615c64f489e",
+            "dylib-built": "2026-12-18",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4"
         }
     ]
 }
