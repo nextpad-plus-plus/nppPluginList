@@ -1169,6 +1169,21 @@
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.0.6"
+        },
+        {
+            "folder-name": "NppFoldTail",
+            "display-name": "NppFoldTail",
+            "version": "1.0.0",
+            "id": "f1260808b8842edbd8083b0ba1ac792ee22e5860ec0124c26417d6d37d0ed8b6",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/NppFoldTail.macos/releases/download/v1.0.0/NppFoldTailv1.0.0.zip",
+            "source-repository": "https://github.com/seantw/NppFoldTail",
+            "description": "Cleaner, more readable code folding: a contracted fold header shows the hidden block's closing delimiter (\"… });\") after the line, in the theme's brace-highlight colour. Display only — the document text never changes.\n\nFeatures:\n- Closing-delimiter tails for C, C++, C#, Java, JavaScript, TypeScript, Go, Swift, CSS, Perl, PHP, Rust, PowerShell, R, JSON/JSON5, HTML and XML; Python and YAML show an ellipsis\n- Optionally appends the hidden closing line's trailing comment\n- Hover the tail to preview the first ten hidden lines; click the … to expand\n- Selecting through a collapsed header extends the selection through the hidden block, so copy and delete operate on the real source\n- Adds Markdown heading and block folding (headings, tables, fenced code, lists) shown as ⋮, and folding for CSS inside HTML <style> elements\n- Settings dialog; Enable is a quick menu toggle\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by Sean Lin (MIT).\n\nmacOS Port Author: Andrew Letov",
+            "author": "Sean Lin; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/NppFoldTail.macos",
+            "dylib-id": "8e11e37f05c0e6489df7bebf4378581e2bd70b50434bb1dce803e56e63dd6a9f",
+            "dylib-built": "2026-12-17",
+            "minos": "11.0",
+            "npp-min-version": "1.0.8"
         }
     ]
 }
