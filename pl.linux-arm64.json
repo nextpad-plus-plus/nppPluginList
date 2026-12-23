@@ -251,14 +251,14 @@
     {
       "folder-name": "NppMarkdownPanel",
       "display-name": "Markdown Panel",
-      "version": "1.0.9",
-      "id": "13b631f1ec3a0e2fff17c098264a00641bb18e615c3748e878abd32a805757e8",
-      "repository": "https://github.com/nextpad-plus-plus-plugins/NppMarkdownPanel.linux/releases/download/v1.0.9/NppMarkdownPanelv1.0.9-linux-arm64.zip",
-      "description": "Real-time Markdown preview panel. Open a .md file and toggle the panel to see a live-rendered preview alongside the editor. Supports GitHub-flavored Markdown, syntax-highlighted code blocks, relative images, dark mode, scroll synchronization, YAML frontmatter, Mermaid diagrams, and export to HTML. Rendering powered by WKWebView with marked.js + highlight.js.\n\nPort Author: Andrey Letov\nHomepage: https://github.com/nextpad-plus-plus-plugins/NppMarkdownPanel.linux",
+      "version": "1.1.4",
+      "id": "d0de74826e3f7adbd96e053aaab6a7c0f668e0994fe3e387ca335c81528a3416",
+      "repository": "https://github.com/nextpad-plus-plus-plugins/NppMarkdownPanel.linux/releases/download/v1.1.4/NppMarkdownPanelv1.1.4-linux-arm64.zip",
+      "description": "Real-time Markdown preview panel. Open a .md file and toggle the panel to see a live-rendered preview alongside the editor. Supports KaTeX math, GitHub alerts and footnotes, clickable task checkboxes, Edit in Preview (type in the preview, the source updates), document outline, export to HTML/PDF/DOCX (selection-aware), formatted rich-text copy, GitHub-flavored Markdown, syntax-highlighted code blocks, relative images, dark mode, scroll synchronization, YAML frontmatter, Mermaid diagrams, and export to HTML. Rendering powered by WKWebView with marked.js + highlight.js.\n\nPort Author: Andrey Letov\nHomepage: https://github.com/nextpad-plus-plus-plugins/NppMarkdownPanel.linux",
       "author": "Jens Wollgarten",
       "homepage": "https://github.com/nextpad-plus-plus-plugins/NppMarkdownPanel.linux",
-      "so-id": "e29d9e4da2f65b4ae1bb608803fef84e8840c7a1dffc2fc9c9831afe86a5a2a1",
-      "so-built": "2026-10-06",
+      "so-id": "27a7000e7ef0071d5baccc4d95688a4a09beace075be9ab9451043393d5d4084",
+      "so-built": "2026-12-23",
       "npp-min-version": "1.1.0"
     },
     {
