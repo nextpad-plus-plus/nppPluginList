@@ -1531,7 +1531,7 @@
             "folder-name": "PythonScript",
             "display-name": "PythonScript",
             "version": "1.0.0",
-            "id": "a4d5553f7d0f12757fbdb7f9becb08a882102e5a5d4f26d7b3370781bf012ba8",
+            "id": "e47440e4f4dd9632f87437d62606724bcbbec7c7a27c8495840c5a617bd882b2",
             "repository": "https://github.com/nextpad-plus-plus-plugins/PythonScript.macos/releases/download/v1.0.0/PythonScriptv1.0.0.zip",
             "description": "Full Python scripting inside Nextpad++ with an embedded Python 3.14 runtime — nothing to install, no system Python used.\n\nFeatures:\n- editor, notepad and console objects scripting the complete Scintilla + application API (Boost.Python)\n- Interactive console panel: multi-line syntax-highlighted input, history, follows the light/dark editor theme\n- Scripts menu: drop .py files in your scripts folder, run from the menu or assign toolbar buttons and shortcuts\n- Python callbacks for editor and application events, synchronous or async\n- Boost.Regex-powered research/rereplace engine with Python-callable replacements\n- Ships startup.py, sample scripts and pip for adding packages to the bundled runtime\n\nApple Silicon, macOS 11+, requires Nextpad++ 1.1.3.\n\nmacOS Port Author: Andrew Letov\nmacOS Homepage: https://github.com/nextpad-plus-plus-plugins/PythonScript.macos",
             "author": "Dave Brotherstone",
