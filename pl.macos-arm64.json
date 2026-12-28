@@ -17,7 +17,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 76,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ham-radio,linting,validation,data"
         },
         {
             "folder-name": "WritingAssistant",
@@ -35,7 +36,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 114,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,writing,privacy"
         },
         {
             "folder-name": "JsonTools",
@@ -52,7 +54,8 @@
             "npp-min-version": "1.1.1",
             "total-downloads": 1717,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "json,formatting,validation,query"
         },
         {
             "folder-name": "SemanticSearch",
@@ -69,7 +72,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 129,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,search,highlighting"
         },
         {
             "folder-name": "NextZip",
@@ -86,7 +90,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 1335,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "archives,files,compression"
         },
         {
             "folder-name": "NppFTP",
@@ -103,7 +108,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 779,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ftp,network,remote-files"
         },
         {
             "folder-name": "nppURLPlugin",
@@ -120,7 +126,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1695,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "url,encoding,web"
         },
         {
             "folder-name": "ComparePlus",
@@ -137,7 +144,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 13270,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "compare,diff,navigation"
         },
         {
             "folder-name": "DoxyIt",
@@ -154,7 +162,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 493,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "comments,documentation,code"
         },
         {
             "folder-name": "indentbyfold",
@@ -171,7 +180,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1030,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "indentation,folding,formatting"
         },
         {
             "folder-name": "qkNppReverseLines",
@@ -188,7 +198,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 663,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "line-tools,text-editing"
         },
         {
             "folder-name": "FoldingLineHider",
@@ -205,7 +216,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 706,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "folding,ui"
         },
         {
             "folder-name": "pork2sausage",
@@ -222,7 +234,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 453,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "automation,shell,text-editing"
         },
         {
             "folder-name": "NppPluginOpenHost",
@@ -239,7 +252,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 824,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "system,files,network"
         },
         {
             "folder-name": "SelectToClipboard",
@@ -256,7 +270,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 929,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "clipboard,selection,automation"
         },
         {
             "folder-name": "NPP_ExportPlugin",
@@ -273,7 +288,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1185,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "export,html,conversion,syntax-highlighting"
         },
         {
             "folder-name": "nppfavorites",
@@ -290,7 +306,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 652,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,navigation,productivity"
         },
         {
             "folder-name": "nppAutoDetectIndent",
@@ -307,7 +324,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 2033,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "indentation,automation"
         },
         {
             "folder-name": "selectquotedtext",
@@ -324,7 +342,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 525,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "selection,text-editing"
         },
         {
             "folder-name": "notepadpp_rpc",
@@ -341,7 +360,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 386,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "integration,fun"
         },
         {
             "folder-name": "nppQuickText",
@@ -358,7 +378,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 801,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "snippets,autocomplete,productivity"
         },
         {
             "folder-name": "NppMarkdownPanel",
@@ -375,7 +396,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 8301,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "markdown,preview,diagrams,export,panel"
         },
         {
             "folder-name": "ElasticTabstops",
@@ -392,7 +414,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 643,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "alignment,columns,formatting"
         },
         {
             "folder-name": "XmlNavigator",
@@ -409,7 +432,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 4051,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "xml,navigation,panel"
         },
         {
             "folder-name": "NppJsonViewer",
@@ -426,7 +450,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 13325,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "json,navigation,formatting,validation,panel"
         },
         {
             "folder-name": "NppLLM",
@@ -443,7 +468,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 830,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,text-editing"
         },
         {
             "folder-name": "NppAIAssistant",
@@ -460,7 +486,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1075,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,chat,panel"
         },
         {
             "folder-name": "NppBeads",
@@ -477,7 +504,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 973,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "tasks,project-management,ai,panel"
         },
         {
             "folder-name": "HexEditor",
@@ -494,7 +522,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1738,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "hex,binary,large-files,text-editing"
         },
         {
             "folder-name": "NPPTextFX2",
@@ -511,7 +540,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 696,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "text-editing,conversion,formatting"
         },
         {
             "folder-name": "xmltools",
@@ -528,7 +558,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 5933,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "xml,formatting,validation,navigation"
         },
         {
             "folder-name": "RandomValuesNppPlugin",
@@ -545,7 +576,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 483,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "generator,passwords,test-data,security"
         },
         {
             "folder-name": "NppZapGremlins",
@@ -562,7 +594,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 347,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "cleanup,encoding,unicode,text-editing"
         },
         {
             "folder-name": "DSpellCheck",
@@ -579,7 +612,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 1073,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "spell-check,writing,i18n"
         },
         {
             "folder-name": "SessionMgr",
@@ -596,7 +630,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 375,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sessions,files,productivity"
         },
         {
             "folder-name": "AnalysePlugin",
@@ -613,7 +648,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 930,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "logs,search,highlighting,panel"
         },
         {
             "folder-name": "PoorMansTSqlFormatter",
@@ -630,7 +666,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 683,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sql,formatting,database"
         },
         {
             "folder-name": "JSMinNPP",
@@ -647,7 +684,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 3231,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "javascript,json,formatting,web"
         },
         {
             "folder-name": "NppChineseConverter",
@@ -664,7 +702,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 278,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "chinese,conversion,i18n"
         },
         {
             "folder-name": "BracketsCheck",
@@ -681,7 +720,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 669,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "brackets,validation,code"
         },
         {
             "folder-name": "HTMLTag",
@@ -698,7 +738,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 1040,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "html,xml,navigation,encoding,web"
         },
         {
             "folder-name": "SurroundSelection",
@@ -715,7 +756,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 182,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "selection,brackets,text-editing"
         },
         {
             "folder-name": "selectNLaunch",
@@ -732,7 +774,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 157,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,automation"
         },
         {
             "folder-name": "SecurePad",
@@ -749,7 +792,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 203,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "encryption,security,privacy"
         },
         {
             "folder-name": "pycalc",
@@ -766,7 +810,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 191,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "python,math,productivity"
         },
         {
             "folder-name": "NppCrossCheck",
@@ -783,7 +828,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 220,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "compare,data,line-tools"
         },
         {
             "folder-name": "RestApiToText",
@@ -800,7 +846,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 564,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "rest-api,network,web,developer-tools"
         },
         {
             "folder-name": "MusicPlayer",
@@ -817,7 +864,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 139,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "media,fun"
         },
         {
             "folder-name": "SpeechPlugin",
@@ -834,7 +882,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 192,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "speech,accessibility"
         },
         {
             "folder-name": "CommentToggler",
@@ -851,7 +900,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 379,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "comments,code,text-editing"
         },
         {
             "folder-name": "NppStripIpAndHost",
@@ -868,7 +918,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 226,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "privacy,logs,cleanup,security"
         },
         {
             "folder-name": "EmojiDescription",
@@ -885,7 +936,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 214,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "unicode,encoding"
         },
         {
             "folder-name": "Linter",
@@ -902,7 +954,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 450,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "linting,code,validation"
         },
         {
             "folder-name": "WakaTime",
@@ -919,7 +972,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 113,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "time-tracking,statistics,productivity"
         },
         {
             "folder-name": "CodeAlignmentNpp",
@@ -936,7 +990,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 765,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "alignment,columns,formatting"
         },
         {
             "folder-name": "ColumnsPlusPlus",
@@ -953,7 +1008,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 865,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "columns,alignment,sorting,data"
         },
         {
             "folder-name": "CustomLineNumbers",
@@ -970,7 +1026,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 346,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ui,line-tools,vim"
         },
         {
             "folder-name": "Compose",
@@ -987,7 +1044,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 319,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "unicode,input,text-editing"
         },
         {
             "folder-name": "CollectionInterface",
@@ -1004,7 +1062,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 539,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "themes,ui,customization"
         },
         {
             "folder-name": "SmartHighlightNPP",
@@ -1021,7 +1080,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 141,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "highlighting,logs,panel"
         },
         {
             "folder-name": "Parakeet",
@@ -1038,7 +1098,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 273,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,speech,translation,productivity"
         },
         {
             "folder-name": "NppMCP",
@@ -1055,7 +1116,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 446,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ai,integration,developer-tools"
         },
         {
             "folder-name": "CSVLint",
@@ -1072,7 +1134,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 1378,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "csv,linting,validation,data"
         },
         {
             "folder-name": "LuaScript",
@@ -1089,7 +1152,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 297,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lua,scripting,automation"
         },
         {
             "folder-name": "Finder",
@@ -1106,7 +1170,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 923,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "file-manager,files,navigation,panel"
         },
         {
             "folder-name": "NppVim",
@@ -1123,7 +1188,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 65,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "vim,keybindings,text-editing"
         },
         {
             "folder-name": "TCSyslogFinder",
@@ -1140,7 +1206,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 14,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "logs,files,enterprise"
         },
         {
             "folder-name": "CodeStats",
@@ -1157,7 +1224,8 @@
             "npp-min-version": "1.0.9",
             "total-downloads": 27,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "statistics,time-tracking,fun"
         },
         {
             "folder-name": "XBrackets",
@@ -1174,7 +1242,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 19,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "brackets,autocomplete,text-editing"
         },
         {
             "folder-name": "NppBplistPlugin",
@@ -1191,7 +1260,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 43,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "binary,xml,conversion,apple"
         },
         {
             "folder-name": "NppSwaggerPanel",
@@ -1208,7 +1278,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 38,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "rest-api,preview,yaml,panel,web"
         },
         {
             "folder-name": "RunPwsh",
@@ -1225,7 +1296,8 @@
             "npp-min-version": "1.0.7",
             "total-downloads": 30,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "shell,terminal,code-runner,automation"
         },
         {
             "folder-name": "AdminSave",
@@ -1242,7 +1314,8 @@
             "npp-min-version": "1.0.9",
             "total-downloads": 28,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,system,security"
         },
         {
             "folder-name": "JsonStringConverter",
@@ -1259,7 +1332,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 119,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "json,conversion,formatting"
         },
         {
             "folder-name": "CommentWrap",
@@ -1276,7 +1350,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 26,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "comments,formatting,writing"
         },
         {
             "folder-name": "FormatSQL",
@@ -1293,7 +1368,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 42,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sql,formatting,conversion,database"
         },
         {
             "folder-name": "ImgTag",
@@ -1310,7 +1386,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 22,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "html,web,images"
         },
         {
             "folder-name": "DocxReader",
@@ -1327,7 +1404,8 @@
             "npp-min-version": "1.1.5",
             "total-downloads": 34,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "documents,conversion,markdown"
         },
         {
             "folder-name": "deckcheck",
@@ -1345,7 +1423,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 10,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "engineering,validation,linting"
         },
         {
             "folder-name": "GitHubRepoViewer",
@@ -1363,7 +1442,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 32,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "github,git,remote-files,panel"
         },
         {
             "folder-name": "GraphBuilderLaz",
@@ -1381,7 +1461,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 14,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "math,visualization,panel"
         },
         {
             "folder-name": "InputSequence",
@@ -1399,7 +1480,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 10,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "generator,line-tools,text-editing"
         },
         {
             "folder-name": "NppLdapFormatter",
@@ -1417,7 +1499,8 @@
             "npp-min-version": "1.0.6",
             "total-downloads": 9,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ldap,formatting,validation,enterprise"
         },
         {
             "folder-name": "NppFoldTail",
@@ -1435,7 +1518,8 @@
             "npp-min-version": "1.0.8",
             "total-downloads": 13,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "folding,ui,code"
         },
         {
             "folder-name": "MarkdownTableEditor",
@@ -1453,7 +1537,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 72,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "markdown,tables,alignment,formatting"
         },
         {
             "folder-name": "NppDocShare",
@@ -1471,7 +1556,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 13,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "collaboration,network,text-editing"
         },
         {
             "folder-name": "YangTreeView",
@@ -1489,7 +1575,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 13,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,panel,network,data"
         },
         {
             "folder-name": "FWDataViz",
@@ -1507,7 +1594,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 10,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "data,columns,highlighting,panel"
         },
         {
             "folder-name": "NestedDSV",
@@ -1525,7 +1613,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 8,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "data,csv,highlighting,panel"
         },
         {
             "folder-name": "PythonScript",
@@ -1542,7 +1631,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 14,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "python,scripting,automation"
         },
         {
             "folder-name": "BatPathIntelliSense",
@@ -1559,7 +1649,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "autocomplete,scripting,files"
         },
         {
             "folder-name": "NoRemoteReopen",
@@ -1576,7 +1667,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sessions,network,files,productivity"
         },
         {
             "folder-name": "YamlProperties",
@@ -1594,7 +1686,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 8,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "yaml,java,conversion"
         },
         {
             "folder-name": "PythonIndent",
@@ -1612,7 +1705,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 7,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "python,indentation,code"
         },
         {
             "folder-name": "TidyText",
@@ -1630,7 +1724,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "cleanup,encoding,unicode,text-editing"
         },
         {
             "folder-name": "NppZenHankaku",
@@ -1648,7 +1743,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "japanese,conversion,unicode,i18n"
         },
         {
             "folder-name": "TomlLint",
@@ -1666,7 +1762,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "toml,linting,formatting,validation"
         },
         {
             "folder-name": "HiddenLexers",
@@ -1684,7 +1781,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,customization"
         },
         {
             "folder-name": "LanguageSelector",
@@ -1702,7 +1800,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 6,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "syntax-highlighting,productivity,ui"
         },
         {
             "folder-name": "NPPColorPicker",
@@ -1720,7 +1819,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 6,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "colors,web,ui"
         },
         {
             "folder-name": "NppImagePreview",
@@ -1738,7 +1838,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 7,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "images,preview,web"
         },
         {
             "folder-name": "NppFormatter",
@@ -1756,7 +1857,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "formatting,code,web,python"
         },
         {
             "folder-name": "NppTranslator",
@@ -1774,7 +1876,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "translation,i18n,writing"
         },
         {
             "folder-name": "FileTools",
@@ -1792,7 +1895,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "yaml,json,csv,conversion,validation"
         },
         {
             "folder-name": "NppDOOM",
@@ -1810,7 +1914,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "games,fun"
         },
         {
             "folder-name": "ColumnTools",
@@ -1828,7 +1933,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "columns,text-editing,data"
         },
         {
             "folder-name": "HLASMLexer",
@@ -1846,7 +1952,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,mainframe"
         },
         {
             "folder-name": "rustnpp",
@@ -1864,7 +1971,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "rust,code-runner,build-tools"
         },
         {
             "folder-name": "rdmd-en-x64",
@@ -1882,7 +1990,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "dlang,code-runner,build-tools"
         },
         {
             "folder-name": "rdmd-ja-x64",
@@ -1900,7 +2009,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "dlang,code-runner,build-tools,japanese"
         },
         {
             "folder-name": "AutoEolFormat",
@@ -1918,7 +2028,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "conversion,automation,files"
         },
         {
             "folder-name": "VSCodeKeymapNpp",
@@ -1936,7 +2047,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "keybindings,productivity"
         },
         {
             "folder-name": "BigFiles",
@@ -1954,7 +2066,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 7,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "large-files,files,logs"
         },
         {
             "folder-name": "nppplugin_ofis2",
@@ -1972,7 +2085,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,navigation,search,productivity"
         },
         {
             "folder-name": "nppcrypt",
@@ -1990,7 +2104,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "encryption,security,hashing,encoding"
         },
         {
             "folder-name": "zoomdisabler",
@@ -2008,7 +2123,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ui,productivity"
         },
         {
             "folder-name": "AutoCodepage",
@@ -2026,7 +2142,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "encoding,automation,i18n"
         },
         {
             "folder-name": "NppEditorConfig",
@@ -2044,7 +2161,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "code,formatting,automation,developer-tools"
         },
         {
             "folder-name": "NppRestoreCursorPosition",
@@ -2062,7 +2180,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,sessions,productivity"
         },
         {
             "folder-name": "SqlColumnHighlighter",
@@ -2080,7 +2199,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 7,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sql,highlighting,database"
         },
         {
             "folder-name": "FixParser",
@@ -2098,7 +2218,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "finance,logs,formatting,validation"
         },
         {
             "folder-name": "StrikeLines",
@@ -2116,7 +2237,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ui,line-tools,productivity"
         },
         {
             "folder-name": "RAScript",
@@ -2134,7 +2256,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,games"
         },
         {
             "folder-name": "OCamlLexer",
@@ -2152,7 +2275,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,linting"
         },
         {
             "folder-name": "GedcomLexer",
@@ -2170,7 +2294,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,genealogy"
         },
         {
             "folder-name": "PipeHat",
@@ -2188,7 +2313,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "healthcare,logs,validation,network,panel"
         },
         {
             "folder-name": "NppMarkdownFeatures",
@@ -2206,7 +2332,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 25,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "markdown,tables,navigation,formatting"
         },
         {
             "folder-name": "NppMenuScripts",
@@ -2224,7 +2351,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "automation,customization,scripting"
         },
         {
             "folder-name": "TreeSitterLexer",
@@ -2242,7 +2370,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,code"
         },
         {
             "folder-name": "FingerText2",
@@ -2260,7 +2389,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "snippets,autocomplete,productivity"
         },
         {
             "folder-name": "MultiReplace",
@@ -2278,7 +2408,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "search,replace,automation,text-editing"
         },
         {
             "folder-name": "NppExec",
@@ -2296,7 +2427,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "shell,terminal,scripting,automation,code-runner"
         },
         {
             "folder-name": "NppSnippets",
@@ -2314,7 +2446,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "snippets,panel,productivity"
         },
         {
             "folder-name": "NppTags",
@@ -2332,7 +2465,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,code,developer-tools"
         },
         {
             "folder-name": "NppGTags",
@@ -2350,7 +2484,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,code,search,autocomplete,developer-tools"
         },
         {
             "folder-name": "QueryFiles",
@@ -2368,7 +2503,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "sql,database,csv,json,data"
         },
         {
             "folder-name": "NppS3",
@@ -2386,7 +2522,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "cloud,remote-files,network"
         },
         {
             "folder-name": "xsvViewer",
@@ -2404,7 +2541,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "csv,data,tables,large-files,panel"
         },
         {
             "folder-name": "NppTextViz",
@@ -2422,7 +2560,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "logs,search,text-editing"
         },
         {
             "folder-name": "NppJavaPlugin",
@@ -2440,7 +2579,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "java,code-runner,build-tools"
         },
         {
             "folder-name": "NX_ASCII_Database_Helper",
@@ -2458,7 +2598,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "engineering,data,navigation"
         },
         {
             "folder-name": "NewFileBrowser",
@@ -2476,7 +2617,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,file-manager,productivity"
         },
         {
             "folder-name": "LocationNavigate",
@@ -2494,7 +2636,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,productivity"
         },
         {
             "folder-name": "StayAwake_NPP",
@@ -2512,7 +2655,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "fun,system,productivity"
         },
         {
             "folder-name": "GotoLineCol",
@@ -2530,7 +2674,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,data,productivity"
         },
         {
             "folder-name": "NppTaskList",
@@ -2548,7 +2693,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "tasks,navigation,panel,productivity"
         },
         {
             "folder-name": "ScrollMarks",
@@ -2566,7 +2712,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ui,navigation,highlighting,bookmarks"
         },
         {
             "folder-name": "DualScrollbars",
@@ -2584,7 +2731,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "ui,navigation,bookmarks"
         },
         {
             "folder-name": "AwWatcherNPP",
@@ -2602,7 +2750,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "time-tracking,statistics,integration"
         },
         {
             "folder-name": "CADdyTools",
@@ -2620,7 +2769,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "engineering,data,conversion,sorting"
         },
         {
             "folder-name": "EnhanceAnyLexer",
@@ -2638,7 +2788,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "highlighting,syntax-highlighting,customization"
         },
         {
             "folder-name": "MergeFilesInOne",
@@ -2656,7 +2807,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 5,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "files,line-tools,data"
         },
         {
             "folder-name": "NavigateTo",
@@ -2674,7 +2826,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "navigation,search,tabs,files"
         },
         {
             "folder-name": "NPPFSIPlugin",
@@ -2692,7 +2845,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "code-runner,terminal,scripting"
         },
         {
             "folder-name": "NppGist",
@@ -2710,7 +2864,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "github,cloud,snippets,integration"
         },
         {
             "folder-name": "NppQrCode",
@@ -2728,7 +2883,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "generator,images,panel"
         },
         {
             "folder-name": "PlantUmlViewer",
@@ -2746,7 +2902,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "diagrams,preview,panel"
         },
         {
             "folder-name": "PreviewHTML",
@@ -2764,7 +2921,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 4,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "html,preview,web,panel"
         },
         {
             "folder-name": "AndroidLogger",
@@ -2782,7 +2940,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "android,logs,developer-tools,lexer"
         },
         {
             "folder-name": "BunyanLogViewer",
@@ -2800,7 +2959,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "logs,json,panel,developer-tools"
         },
         {
             "folder-name": "NppEventExec",
@@ -2818,7 +2978,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "automation,scripting,integration"
         },
         {
             "folder-name": "NWScript",
@@ -2836,7 +2997,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,games"
         },
         {
             "folder-name": "Papyrus",
@@ -2854,7 +3016,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "lexer,syntax-highlighting,games"
         },
         {
             "folder-name": "CsvQuery",
@@ -2872,7 +3035,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "csv,sql,database,data,panel"
         },
         {
             "folder-name": "CsvVisualEditor",
@@ -2890,7 +3054,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "csv,data,tables,text-editing,panel"
         },
         {
             "folder-name": "DraftSync",
@@ -2908,7 +3073,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "notes,files,automation,cloud"
         },
         {
             "folder-name": "ExtSettings",
@@ -2926,7 +3092,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "customization,ui,text-editing"
         },
         {
             "folder-name": "WebEdit",
@@ -2944,7 +3111,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "html,web,snippets,text-editing"
         },
         {
             "folder-name": "CalcStudioEPM",
@@ -2962,7 +3130,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "enterprise,cloud,developer-tools,scripting"
         },
         {
             "folder-name": "CSScriptNpp",
@@ -2980,7 +3149,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "csharp,scripting,code-runner,developer-tools"
         },
         {
             "folder-name": "dbgpPlugin",
@@ -2998,7 +3168,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "debugging,developer-tools,network"
         },
         {
             "folder-name": "ERPHelper",
@@ -3016,7 +3187,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "enterprise,rest-api,xml,network"
         },
         {
             "folder-name": "NppESPHome",
@@ -3034,7 +3206,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "iot,hardware,yaml,panel"
         },
         {
             "folder-name": "RedisPlugin",
@@ -3052,7 +3225,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "database,network,developer-tools,panel"
         },
         {
             "folder-name": "TroiaLens",
@@ -3070,7 +3244,8 @@
             "npp-min-version": "1.1.4",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "enterprise,logs,sql,panel"
         },
         {
             "folder-name": "nppRandomStringGenerator",
@@ -3088,7 +3263,8 @@
             "npp-min-version": "1.1.0",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "generator,passwords,test-data,security"
         },
         {
             "folder-name": "HugeFiles",
@@ -3106,7 +3282,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "large-files,files,json,search"
         },
         {
             "folder-name": "NppXmlTree",
@@ -3124,7 +3301,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 3,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "xml,navigation,text-editing,panel"
         },
         {
             "folder-name": "exec++",
@@ -3142,7 +3320,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "shell,terminal,code-runner,json"
         },
         {
             "folder-name": "VirtualTabGroups",
@@ -3160,7 +3339,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "tabs,panel,productivity"
         },
         {
             "folder-name": "VirtualFolders",
@@ -3178,7 +3358,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "tabs,panel,productivity,file-manager"
         },
         {
             "folder-name": "PersianKit",
@@ -3196,7 +3377,8 @@
             "npp-min-version": "1.1.3",
             "total-downloads": 2,
             "icon-url": "",
-            "screenshot-url": ""
+            "screenshot-url": "",
+            "tags": "rtl,i18n,fonts,json"
         }
     ]
 }
