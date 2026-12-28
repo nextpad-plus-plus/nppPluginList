@@ -2549,6 +2549,42 @@
             "total-downloads": 0,
             "icon-url": "",
             "screenshot-url": ""
+        },
+        {
+            "folder-name": "ScrollMarks",
+            "display-name": "ScrollMarks",
+            "version": "1.0.0",
+            "id": "6a5408295517efcb14ed3d64f28565354c0ed05da17641306d286163addb56b6",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/ScrollMarks.macos/releases/download/v1.0.0/ScrollMarksv1.0.0.zip",
+            "source-repository": "https://github.com/Hong-Seungmin/ScrollMarks",
+            "description": "Shows where things are in the whole document, in a thin bar next to the vertical scrollbar: every occurrence of the selected text, bookmarks, change history, Mark results, style tokens and the caret. Click a marker to look there, hover it to preview the lines around it with the editor's own fonts and colors. English and Korean UI.\n\nRequires Nextpad++ 1.1.5 or later (dormant on older versions).\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by Hong-Seungmin (GPL-3.0).\n\nmacOS Port Author: Andrew Letov.",
+            "author": "Hong-Seungmin; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/ScrollMarks.macos",
+            "dylib-id": "0e956b419feac25b135ac80763465313865b6f847e859313e9aebd94d5a7fe1b",
+            "dylib-built": "2026-12-27",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4",
+            "total-downloads": 0,
+            "icon-url": "",
+            "screenshot-url": ""
+        },
+        {
+            "folder-name": "DualScrollbars",
+            "display-name": "Dual Scrollbars",
+            "version": "1.0.0",
+            "id": "baef9d00d3a0d6b01e735c73ddc206428362f5cebcaa44d63171d69fef396939",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/DualScrollbars.macos/releases/download/v1.0.0/DualScrollbarsv1.0.0.zip",
+            "source-repository": "https://github.com/SaiyajinK/Dual-Scrollbars-for-Notepad-Plus-Plus",
+            "description": "Adds a second vertical scrollbar on the left of the editor plus a mirrored strip with line numbers, bookmarks, change-history markers and fold boxes - synchronized both ways. Click a line number to select the line, drag to extend, click the marker column to toggle a bookmark.\n\nRequires Nextpad++ 1.1.5 or later (dormant on older versions).\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by SaiyajinK (ported with the author's permission).\n\nmacOS Port Author: Andrew Letov.",
+            "author": "SaiyajinK; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/DualScrollbars.macos",
+            "dylib-id": "9611a8c2d5c97ca59aa4b8f21aefe363cf819eb476f00efa3420f586b59f1ad5",
+            "dylib-built": "2026-12-27",
+            "minos": "11.0",
+            "npp-min-version": "1.1.4",
+            "total-downloads": 0,
+            "icon-url": "",
+            "screenshot-url": ""
         }
     ]
 }
