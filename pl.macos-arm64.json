@@ -3071,6 +3071,24 @@
             "total-downloads": 0,
             "icon-url": "",
             "screenshot-url": ""
+        },
+        {
+            "folder-name": "nppRandomStringGenerator",
+            "display-name": "Random String Generator",
+            "version": "1.0.0",
+            "id": "0cc7472afd99577543dc90d5104fe4f64203c7967e8e33866d563c736da9ef97",
+            "repository": "https://github.com/nextpad-plus-plus-plugins/nppRandomStringGenerator.macos/releases/download/v1.0.0/nppRandomStringGeneratorv1.0.0.zip",
+            "source-repository": "https://github.com/cmbsolutions/nppRandomStringGenerator",
+            "description": "Generate any number of random passwords/strings or GUIDs: pick character classes (numbers, lowercase, uppercase, an editable symbol set) with constraints (begin with a letter, no similar characters like i/l/1/O/0, no duplicate or sequential runs), fixed or random length, prefix/suffix, and multi-core generation with cancel. Output to a new document, appended to the current document, appended to every line of a datafile with a separator, or replacing a placeholder token per line. GUID tab with the N/D/B/P/X formats, plus an Insert GUID at cursor dialog including the Unreal Engine (ID=...) form.\n\nUniversal binary (Apple Silicon + Intel).\n\nOriginal plugin by Maurice / CMBSolutions (MIT).\n\nmacOS Port Author: Andrew Letov.",
+            "author": "Maurice / CMBSolutions; macOS port by Andrew Letov",
+            "homepage": "https://github.com/nextpad-plus-plus-plugins/nppRandomStringGenerator.macos",
+            "dylib-id": "e42187c39f06bd7c78388334f918a18a763da90d07d9d9c3e622ce4c9ae59964",
+            "dylib-built": "2026-12-28",
+            "minos": "11.0",
+            "npp-min-version": "1.1.0",
+            "total-downloads": 0,
+            "icon-url": "",
+            "screenshot-url": ""
         }
     ]
 }
