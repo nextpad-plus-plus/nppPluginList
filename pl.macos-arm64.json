@@ -15,7 +15,7 @@
             "dylib-built": "2026-11-04",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 76,
+            "total-downloads": 77,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ham-radio,linting,validation,data"
@@ -34,7 +34,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 114,
+            "total-downloads": 122,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ai,writing,privacy"
@@ -52,7 +52,7 @@
             "dylib-built": "2026-10-16",
             "minos": "12.0",
             "npp-min-version": "1.1.1",
-            "total-downloads": 1717,
+            "total-downloads": 1755,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "json,formatting,validation,query"
@@ -88,7 +88,7 @@
             "dylib-built": "2026-12-22",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 1335,
+            "total-downloads": 1352,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "archives,files,compression"
@@ -106,7 +106,7 @@
             "dylib-built": "2026-10-15",
             "minos": "12.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 779,
+            "total-downloads": 785,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ftp,network,remote-files"
@@ -124,7 +124,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 1695,
+            "total-downloads": 1697,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "url,encoding,web"
@@ -142,7 +142,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 13270,
+            "total-downloads": 13489,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "compare,diff,navigation"
@@ -178,7 +178,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 1030,
+            "total-downloads": 1031,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "indentation,folding,formatting"
@@ -196,7 +196,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 663,
+            "total-downloads": 665,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "line-tools,text-editing"
@@ -214,7 +214,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 706,
+            "total-downloads": 708,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "folding,ui"
@@ -268,7 +268,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 929,
+            "total-downloads": 932,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "clipboard,selection,automation"
@@ -304,7 +304,7 @@
             "dylib-built": "2026-06-16",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 652,
+            "total-downloads": 654,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "files,navigation,productivity"
@@ -322,7 +322,7 @@
             "dylib-built": "2026-06-16",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 2033,
+            "total-downloads": 2034,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "indentation,automation"
@@ -340,7 +340,7 @@
             "dylib-built": "2026-05-11",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 525,
+            "total-downloads": 526,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "selection,text-editing"
@@ -376,7 +376,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 801,
+            "total-downloads": 803,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "snippets,autocomplete,productivity"
@@ -394,7 +394,7 @@
             "dylib-built": "2026-12-22",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 8301,
+            "total-downloads": 8461,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "markdown,preview,diagrams,export,panel"
@@ -430,7 +430,7 @@
             "dylib-built": "2026-10-15",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 4051,
+            "total-downloads": 4070,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "xml,navigation,panel"
@@ -448,7 +448,7 @@
             "dylib-built": "2026-10-15",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 13325,
+            "total-downloads": 13419,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "json,navigation,formatting,validation,panel"
@@ -466,7 +466,7 @@
             "dylib-built": "2026-05-11",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 830,
+            "total-downloads": 832,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ai,text-editing"
@@ -484,7 +484,7 @@
             "dylib-built": "2026-10-15",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 1075,
+            "total-downloads": 1081,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ai,chat,panel"
@@ -502,7 +502,7 @@
             "dylib-built": "2026-11-18",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 973,
+            "total-downloads": 977,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "tasks,project-management,ai,panel"
@@ -520,7 +520,7 @@
             "dylib-built": "2026-05-15",
             "minos": "15.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 1738,
+            "total-downloads": 1747,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "hex,binary,large-files,text-editing"
@@ -538,7 +538,7 @@
             "dylib-built": "2026-06-16",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 696,
+            "total-downloads": 699,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "text-editing,conversion,formatting"
@@ -556,7 +556,7 @@
             "dylib-built": "2026-07-02",
             "minos": "12.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 5933,
+            "total-downloads": 5973,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "xml,formatting,validation,navigation"
@@ -574,7 +574,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 483,
+            "total-downloads": 493,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "generator,passwords,test-data,security"
@@ -610,7 +610,7 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 1073,
+            "total-downloads": 1086,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "spell-check,writing,i18n"
@@ -628,7 +628,7 @@
             "dylib-built": "2026-06-18",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 375,
+            "total-downloads": 376,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "sessions,files,productivity"
@@ -646,7 +646,7 @@
             "dylib-built": "2026-10-15",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 930,
+            "total-downloads": 938,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "logs,search,highlighting,panel"
@@ -664,7 +664,7 @@
             "dylib-built": "2026-06-16",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 683,
+            "total-downloads": 685,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "sql,formatting,database"
@@ -682,7 +682,7 @@
             "dylib-built": "2026-06-05",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 3231,
+            "total-downloads": 3248,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "javascript,json,formatting,web"
@@ -700,7 +700,7 @@
             "dylib-built": "2026-06-21",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 278,
+            "total-downloads": 279,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "chinese,conversion,i18n"
@@ -718,7 +718,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 669,
+            "total-downloads": 671,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "brackets,validation,code"
@@ -736,7 +736,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 1040,
+            "total-downloads": 1048,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "html,xml,navigation,encoding,web"
@@ -754,7 +754,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 182,
+            "total-downloads": 183,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "selection,brackets,text-editing"
@@ -808,7 +808,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 191,
+            "total-downloads": 192,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "python,math,productivity"
@@ -844,7 +844,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 564,
+            "total-downloads": 566,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "rest-api,network,web,developer-tools"
@@ -898,7 +898,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 379,
+            "total-downloads": 380,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "comments,code,text-editing"
@@ -952,7 +952,7 @@
             "dylib-built": "2026-10-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 450,
+            "total-downloads": 452,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "linting,code,validation"
@@ -988,7 +988,7 @@
             "dylib-built": "2026-07-01",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 765,
+            "total-downloads": 768,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "alignment,columns,formatting"
@@ -1006,7 +1006,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 865,
+            "total-downloads": 889,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "columns,alignment,sorting,data"
@@ -1024,7 +1024,7 @@
             "dylib-built": "2026-10-26",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 346,
+            "total-downloads": 349,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ui,line-tools,vim"
@@ -1042,7 +1042,7 @@
             "dylib-built": "2026-07-02",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 319,
+            "total-downloads": 320,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "unicode,input,text-editing"
@@ -1060,7 +1060,7 @@
             "dylib-built": "2026-07-03",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 539,
+            "total-downloads": 543,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "themes,ui,customization"
@@ -1078,7 +1078,7 @@
             "dylib-built": "2026-10-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 141,
+            "total-downloads": 144,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "highlighting,logs,panel"
@@ -1096,7 +1096,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 273,
+            "total-downloads": 279,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ai,speech,translation,productivity"
@@ -1114,7 +1114,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 446,
+            "total-downloads": 468,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ai,integration,developer-tools"
@@ -1132,7 +1132,7 @@
             "dylib-built": "2026-12-29",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 1378,
+            "total-downloads": 1430,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "csv,linting,validation,data"
@@ -1150,7 +1150,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 297,
+            "total-downloads": 306,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "lua,scripting,automation"
@@ -1168,7 +1168,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 923,
+            "total-downloads": 953,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "file-manager,files,navigation,panel"
@@ -1186,7 +1186,7 @@
             "dylib-built": "2026-10-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 65,
+            "total-downloads": 66,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "vim,keybindings,text-editing"
@@ -1222,7 +1222,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.9",
-            "total-downloads": 27,
+            "total-downloads": 29,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "statistics,time-tracking,fun"
@@ -1240,7 +1240,7 @@
             "dylib-built": "2026-12-10",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 19,
+            "total-downloads": 20,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "brackets,autocomplete,text-editing"
@@ -1258,7 +1258,7 @@
             "dylib-built": "2026-12-11",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 43,
+            "total-downloads": 46,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "binary,xml,conversion,apple"
@@ -1276,7 +1276,7 @@
             "dylib-built": "2026-12-11",
             "minos": "11.0",
             "npp-min-version": "1.0.7",
-            "total-downloads": 38,
+            "total-downloads": 40,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "rest-api,preview,yaml,panel,web"
@@ -1312,7 +1312,7 @@
             "dylib-built": "2026-12-11",
             "minos": "11.0",
             "npp-min-version": "1.0.9",
-            "total-downloads": 28,
+            "total-downloads": 30,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "files,system,security"
@@ -1330,7 +1330,7 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 119,
+            "total-downloads": 133,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "json,conversion,formatting"
@@ -1348,7 +1348,7 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 26,
+            "total-downloads": 28,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "comments,formatting,writing"
@@ -1366,7 +1366,7 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 42,
+            "total-downloads": 43,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "sql,formatting,conversion,database"
@@ -1384,7 +1384,7 @@
             "dylib-built": "2026-12-14",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 22,
+            "total-downloads": 24,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "html,web,images"
@@ -1402,7 +1402,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.5",
-            "total-downloads": 34,
+            "total-downloads": 36,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "documents,conversion,markdown"
@@ -1440,7 +1440,7 @@
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 32,
+            "total-downloads": 39,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "github,git,remote-files,panel"
@@ -1459,7 +1459,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 14,
+            "total-downloads": 15,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "math,visualization,panel"
@@ -1478,7 +1478,7 @@
             "dylib-built": "2026-12-17",
             "minos": "11.0",
             "npp-min-version": "1.0.6",
-            "total-downloads": 10,
+            "total-downloads": 11,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "generator,line-tools,text-editing"
@@ -1516,7 +1516,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.0.8",
-            "total-downloads": 13,
+            "total-downloads": 15,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "folding,ui,code"
@@ -1535,7 +1535,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 72,
+            "total-downloads": 86,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "markdown,tables,alignment,formatting"
@@ -1554,7 +1554,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 13,
+            "total-downloads": 14,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "collaboration,network,text-editing"
@@ -1629,7 +1629,7 @@
             "dylib-built": "2026-12-23",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 14,
+            "total-downloads": 23,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "python,scripting,automation"
@@ -1684,7 +1684,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 8,
+            "total-downloads": 10,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "yaml,java,conversion"
@@ -1703,7 +1703,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 7,
+            "total-downloads": 15,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "python,indentation,code"
@@ -1722,7 +1722,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 4,
+            "total-downloads": 6,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "cleanup,encoding,unicode,text-editing"
@@ -1836,7 +1836,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 7,
+            "total-downloads": 14,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "images,preview,web"
@@ -1855,7 +1855,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 5,
+            "total-downloads": 7,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "formatting,code,web,python"
@@ -1893,7 +1893,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 4,
+            "total-downloads": 6,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "yaml,json,csv,conversion,validation"
@@ -1931,7 +1931,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 5,
+            "total-downloads": 9,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "columns,text-editing,data"
@@ -1969,7 +1969,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 3,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "rust,code-runner,build-tools"
@@ -2064,7 +2064,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 7,
+            "total-downloads": 11,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "large-files,files,logs"
@@ -2102,7 +2102,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 3,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "encryption,security,hashing,encoding"
@@ -2140,7 +2140,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "encoding,automation,i18n"
@@ -2197,7 +2197,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 7,
+            "total-downloads": 10,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "sql,highlighting,database"
@@ -2292,7 +2292,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "lexer,syntax-highlighting,genealogy"
@@ -2330,7 +2330,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 25,
+            "total-downloads": 45,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "markdown,tables,navigation,formatting"
@@ -2368,7 +2368,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 3,
+            "total-downloads": 5,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "lexer,syntax-highlighting,code"
@@ -2406,7 +2406,7 @@
             "dylib-built": "2026-12-24",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 5,
+            "total-downloads": 7,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "search,replace,automation,text-editing"
@@ -2425,7 +2425,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 4,
+            "total-downloads": 9,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "shell,terminal,scripting,automation,code-runner"
@@ -2501,7 +2501,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 3,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "sql,database,csv,json,data"
@@ -2539,7 +2539,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 5,
+            "total-downloads": 7,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "csv,data,tables,large-files,panel"
@@ -2615,7 +2615,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "files,file-manager,productivity"
@@ -2634,7 +2634,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "navigation,productivity"
@@ -2672,7 +2672,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 6,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "navigation,data,productivity"
@@ -2729,7 +2729,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "ui,navigation,bookmarks"
@@ -2748,7 +2748,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "time-tracking,statistics,integration"
@@ -2767,7 +2767,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "engineering,data,conversion,sorting"
@@ -2805,7 +2805,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 5,
+            "total-downloads": 6,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "files,line-tools,data"
@@ -2843,7 +2843,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "code-runner,terminal,scripting"
@@ -2881,7 +2881,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 3,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "generator,images,panel"
@@ -2919,7 +2919,7 @@
             "dylib-built": "2026-12-27",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 4,
+            "total-downloads": 14,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "html,preview,web,panel"
@@ -2938,7 +2938,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 3,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "android,logs,developer-tools,lexer"
@@ -3033,7 +3033,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 8,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "csv,sql,database,data,panel"
@@ -3052,7 +3052,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 3,
+            "total-downloads": 11,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "csv,data,tables,text-editing,panel"
@@ -3109,7 +3109,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "html,web,snippets,text-editing"
@@ -3223,7 +3223,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.4",
-            "total-downloads": 2,
+            "total-downloads": 3,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "database,network,developer-tools,panel"
@@ -3261,7 +3261,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.0",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "generator,passwords,test-data,security"
@@ -3280,7 +3280,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "large-files,files,json,search"
@@ -3299,7 +3299,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 3,
+            "total-downloads": 17,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "xml,navigation,text-editing,panel"
@@ -3318,7 +3318,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 4,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "shell,terminal,code-runner,json"
@@ -3337,7 +3337,7 @@
             "dylib-built": "2026-12-28",
             "minos": "11.0",
             "npp-min-version": "1.1.3",
-            "total-downloads": 2,
+            "total-downloads": 6,
             "icon-url": "",
             "screenshot-url": "",
             "tags": "tabs,panel,productivity"
